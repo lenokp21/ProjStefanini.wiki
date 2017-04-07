@@ -3,9 +3,8 @@ Welcome to the ProjStefanini wiki!
 Aplicação teste da segunda fase de teste da Stefanini.
 <br/>
 MER - Modelo de Entidade e Relacionamento
-<p>
-Relacionamento entre o Empregado a Empresa e a sua função;
-Empresa 1 ---- * Empregados
-Empregado * ----- 1 Empresa
-Empregado * ------1 Função.
-</p>
+<br/>
+Relacionamento entre o Empregado a Empresa e a sua função;<br/>
+Empresa 1 ---- * Empregados<br/>
+Empregado * ----- 1 Empresa<br/>
+Empregado * ------1 Função.<br/>
